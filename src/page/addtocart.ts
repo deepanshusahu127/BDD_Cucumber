@@ -15,3 +15,4 @@ export class AddToCartPage {
         this.cartBadge = page.locator(".shopping_cart_badge");
     }
 }
+//first test case 
